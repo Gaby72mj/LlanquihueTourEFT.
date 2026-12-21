@@ -1,0 +1,3 @@
+T001;Ruta Gastronomica;Gastronomico;20000;2;12.345.678-5
+T002;Paseo Lago Llanquihue;Lacustre;25000;3;12.345.678-5
+T003;Excursion Cultural;Cultural;15000;2;12.345.678-5

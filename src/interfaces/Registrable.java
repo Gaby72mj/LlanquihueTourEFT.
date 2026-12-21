@@ -1,4 +1,8 @@
 package interfaces;
 
-public class Registrable {
+public interface Registrable {
+
+    void registrar();
+
+    String mostrarDatos();
 }
