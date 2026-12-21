@@ -1,0 +1,3 @@
+P001;Experiencia Llanquihue;10;T001,T002,T003
+P002;Aventura Lacustre;8;T002
+P003;Experiencia Cultural;12;T001,T003
